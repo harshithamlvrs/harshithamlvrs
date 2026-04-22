@@ -4,7 +4,7 @@ Welcome to my GitHub profile!
 
 I'm currently pursuing a Bachelor's in Electrical and Computer Engineering at Wayne State University. My curiosity drives me to explore areas in Electrical Engineering and AI, and I’m always excited to learn and develop new projects.
 
-- 🌱 Currently learning: Verilog, Arduino, and Circuit Design
+- 🌱 Currently learning: Foundations in AI Engineering, Arduino, and Circuit Design
 - 👯 Open to collaborating on open-source projects
 - 🤔 Seeking to broaden my experience
 - 💬 Ask me about anything ECE!
